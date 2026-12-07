@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Restaurant Management System</b> — Restaurant management web app: reservations, menu, orders and billing. Flask + MySQL (DBMS course project).
+  <b>Restaurant Management System</b> — Restaurant management web app: reservations, menu, orders and billing. Flask + MySQL.
   <br><br>
   <a href="https://adityastyn-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/adityastyn"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/aditya-satyanarayanan"><b>LinkedIn</b></a>
 </p>
@@ -17,7 +17,7 @@
 <!-- body -->
 ## Overview
 
-A Flask web app backed by **MySQL** for running a small restaurant: table **reservations**, **menu** management, **orders** per table and **billing**. Built for the Database Management Systems course.
+A Flask web app backed by **MySQL** for running a small restaurant: table **reservations**, **menu** management, **orders** per table and **billing**.
 
 ## Routes
 
